@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<title>Probe</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"SoftEdge"}
+</script>
+</head>
+<body>
+<svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#4f46e5"/><path d="M18 41 L32 19 L46 41" fill="none" stroke="#fff"/></svg>
+<p>Next &rarr; here &copy; 2026</p>
+</body>
+</html>
